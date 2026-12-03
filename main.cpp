@@ -7,12 +7,6 @@ void count_down() {
     (void)acc;
 }
 
-void sum_squares() {
-    int acc = 0;
-    for (int i = -5; i <= 5; ++i) acc += i * i;
-    (void)acc;
-}
-
 void reverse_text() {
     std::string text = "signal";
     std::string rev;
@@ -28,17 +22,14 @@ void sum_evens() {
 }
 
 extern "C" int quiet_kite();
-extern "C" void amber_willow();
-extern "C" void gentle_kite();
-extern "C" void ivory_maple();
+extern "C" void lunar_ripple();
+extern "C" void hidden_willow();
 
 int main() {
     count_down();
-    sum_squares();
     reverse_text();
     sum_evens();
-    amber_willow();
-    gentle_kite();
-    ivory_maple();
+    lunar_ripple();
+    hidden_willow();
     return quiet_kite();
 }
