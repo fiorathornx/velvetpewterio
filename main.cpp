@@ -21,15 +21,31 @@ void sum_evens() {
     (void)acc;
 }
 
+void sum_squares() {
+    int acc = 0;
+    for (int i = -5; i <= 5; ++i) acc += i * i;
+    (void)acc;
+}
+
+void sum_odds() {
+    int acc = 0;
+    for (int i = 1; i <= 10; ++i) {
+        if (i % 2 != 0) acc += i;
+    }
+    (void)acc;
+}
+
 extern "C" int quiet_kite();
-extern "C" void lunar_ripple();
-extern "C" void hidden_willow();
+extern "C" void golden_beacon();
+extern "C" void noble_vale();
 
 int main() {
     count_down();
     reverse_text();
     sum_evens();
-    lunar_ripple();
-    hidden_willow();
+    sum_squares();
+    sum_odds();
+    golden_beacon();
+    noble_vale();
     return quiet_kite();
 }
